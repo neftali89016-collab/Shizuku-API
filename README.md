@@ -1,4 +1,4 @@
-nnn# Shizuku-API
+ Shizuku-API
 
 Shizuku API is the API provided by [Shizuku](https://github.com/RikkaApps/Shizuku) and [Sui](https://github.com/RikkaApps/Sui). With Shizuku API, you can call your Java/JNI code with root/shell (ADB) identity.
 
@@ -257,3 +257,20 @@ We also provides [HiddenApiRefinePlugin](https://github.com/RikkaApps/HiddenApiR
 - It's better to use check Sui with `Sui#isSui` before using Shizuku only methods in `ShizukuProvider`
 
 </details>
+
+** <provider
+    android:name="rikka.shizuku.ShizukuProvider"
+    android:authorities="${applicationId}.shizuku"
+    android:multiprocess="false"
+    android:enabled="true"
+    android:exported="true"
+    android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+<!-- android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" is to protect this provider from accessing by normal apps -->@TOT SAМЫЙ BAHA:increase_touch_sensitivity:1.0
+optimize_pointer_seed:0
+enable_touchscreen_boots:true
+set_ain_acceleration:50
+calibrate_aim_assist:true
+disable_automatic_hapic_feedback:0
+touch_vibration_enabled:0
+reduce_input_delay:15🥰
